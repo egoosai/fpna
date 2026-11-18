@@ -1,4 +1,4 @@
-<!-- STEP 01.01 INIT django -->
+<!-- STEP 01.01 django init -->
 # 01 INIT
 ```shell
 python -m venv env
@@ -130,26 +130,21 @@ touch apps/__init__.py
 mkdir -p apps/core_users
 python manage.py startapp core_users apps/core_users
 ```
-<!-- STEP 02.02 add core_users to INSTALLED_APPS-->
-```
-<!-- STEP 02 customer core_users.model-->
-<!-- STEP 02.01 create core_users.model-->
-```SHELL
-mkdir apps
-touch apps/__init__.py
-mkdir -p apps/core_users
-python manage.py startapp core_users apps/core_users
-```
 <!-- STEP 02.07 migrate and createsuperuser-->
 ```shell
 python manage.py makemigrations
 python manage.py migrate
 python manage.py createsuperuser
 ```
-<!-- STEP 04.01 startapps -->
+<!-- STEP 94.01 startapps -->
 ```shell
 mkdir -p apps/bookstore
 mkdir -p apps/blog
 python manage.py startapp bookstore apps/bookstore
 python manage.py startapp blog apps/blog
+```
+<!-- STEP 04.01 startapps -->
+```shell
+mkdir -p apps/common
+python manage.py startapp common apps/common
 ```

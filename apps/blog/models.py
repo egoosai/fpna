@@ -1,7 +1,7 @@
 from django.db import models
 
 # Create your models here.
-# STEP 04.06 create models
+# STEP 94.04 create models
 class Post(models.Model):
     title = models.CharField(max_length=200)
     content = models.TextField()

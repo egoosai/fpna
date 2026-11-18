@@ -1,12 +1,16 @@
-# django==5.2.1
-# django-import-export
-# openpyxl
-# pandas
-# django-unfold
-# bptk_py
-# celery
-# Redis
+# 项目概况
+## 背景
+多工厂跨国注塑，模具行业的财务运营分析平台建立
+## 需求
+### 数据采集
+有些信息和业务逻辑没有沉淀在现有的系统（erp，oa，mes等），都在各自电脑中的excel，pdf，word，和脑子里。把这些信息采集到系统中，方便后续的数据集成和数据分析。
+第一阶段先做预算信息的采集，第二阶段做其他信息的采集。
+### 数据集成
+把不同系统中（SAP,MES,OA等）的数据集成到一起，方便后续的数据分析。
+### 数据分析
+分析数据，发现问题和规律，为决策提供支持。（bi和系统动力学）
 
+# 技术选型
 unfold + service层（编排，指标，查询） +django-treebeard + view + HTMLX + powerbi + celery + redis + bptk + django-import-export + openpyxl + pandas
 
 

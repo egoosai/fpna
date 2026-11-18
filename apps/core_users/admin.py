@@ -4,7 +4,7 @@ from .models import User
 
 # Register your models here.
 
-# STEP 02.06 在 Admin 中注册自定义的 User 模型,并自定义字段
+# STEP 02.06 注册admin站点，并定义ModelAdmin
 @admin.register(User)
 class CustomUserAdmin(UserAdmin):
   # 在后台列表页展示的字段

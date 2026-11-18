@@ -17,6 +17,7 @@ class User(AbstractUser):
   # department = models.ForeignKey('core_org.Department', on_delete=models.SET_NULL, null=True, blank=True, verbose_name="所属部门")
 
   class Meta:
+    db_table = 'core_user' # 默认的表名是 appname_modelname，若以后迁移到其他app，表名也会自动变，这里可以指定一个固定的表名
     verbose_name = "用户"
     verbose_name_plural = verbose_name
 

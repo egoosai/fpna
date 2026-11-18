@@ -21,6 +21,6 @@ from apps.blog.admin import blog_site
 
 urlpatterns = [
     path('admin/', admin.site.urls),# STEP 03.03 此时默认的admin已经不再使用，替换为自定义的admin
-    path('bookstore_admin/', bookstore_admin_site.urls),# STEP 04.06 URLCONF
-    path('blog_admin/', blog_site.urls),# STEP 04.06 URLCONF
+    path('bookstore_admin/', bookstore_admin_site.urls),# STEP 94.05 URLCONF
+    path('blog_admin/', blog_site.urls),# STEP 94.05 URLCONF
 ]

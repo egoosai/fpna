@@ -2,7 +2,7 @@ from django.contrib import admin
 from django.contrib.admin.sites import AdminSite
 # Register your models here.
 
-# STEP 04.04 创建一个自定义的 Admin 站点
+# STEP 94.04 创建一个自定义的 Admin 站点
 class BookstoreAdminSite(AdminSite):
     site_header = 'The Bookstore Admin'
     site_title = 'Bookstore Admin Portal'

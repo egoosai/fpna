@@ -42,7 +42,8 @@ INSTALLED_APPS = [
     # LOCAL APPS
     # STEP 02.03 add to INSTALLED_APPS
     'apps.core_users',
-    # STEP 04.03 add to INSTALLED_APPS
+    'apps.common', # STEP 04.03 add to INSTALLED_APPS
+    # STEP 94.03 add to INSTALLED_APPS
     'apps.blog',
     'apps.bookstore',
 ]

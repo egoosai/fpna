@@ -104,3 +104,9 @@ yarn.lock.bak
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# ---- Obsidian / Copilot local data ----
+/.obsidian/
+/.copilot/
+/copilot/
+/.opencode/skills/
