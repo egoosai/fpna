@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "edgeRouting": 2,
+  "tables": {
+    "public.accounting_subjects": { "x": 1107, "y": 455 },
+    "public.bom": { "x": 1359, "y": 59 },
+    "public.bom_item": { "x": 1077, "y": 54 },
+    "public.material": { "x": 1255, "y": -215 },
+    "public.order_items": { "x": -281, "y": 36 },
+    "public.orders": { "x": 328, "y": 57 },
+    "public.products": { "x": 24, "y": 401 },
+    "public.users": { "x": 632, "y": 57 }
+  },
+  "groups": {
+  },
+  "edges": {
+    "__group__:ecommerce_core::product_id|__group__:product_management::id": {
+      "waypoints": [
+        { "x": 292, "y": 136 },
+        { "x": 292, "y": 481 }
+      ]
+    }
+  }
+}

@@ -3,7 +3,7 @@
 ```shell
 python -m venv env
 source env/bin/activate
-pip install django==5.2.19
+pip install django==6.1.3
 django-admin startproject core .
 ```
 <!-- STEP 01.02 git init -->

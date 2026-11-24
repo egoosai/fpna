@@ -1,0 +1,66 @@
+## [[FIN]]
+
+
+## 业务部门
+- 制造中心
+	- 生产中心
+		- MOLDING
+		- ASSY
+		- CNC
+		- SPRY
+		- PADP
+		- AUTO
+	- 辅助生产
+		- TOOL
+			- 模具设计/制作/维修/保养
+			- 工装夹具设计/制作/维修/保养
+		- QA
+			- SQE
+			- QS
+			- CQE
+			- IPQC
+		- PED
+		- R&D
+		- PMD
+		- Equip MTN
+		- ME
+			- IE
+			- 工艺
+		- PE
+	- 设备厂务部门
+		- 设备维护组
+			- 注塑机/cnc/装配线/自动化线维修
+			- 预防性维护PM/TPM推进
+			- 备件管理
+		- Facility & utilities
+			- Utilities(配电，空压，冷却水，冰水，蒸气)
+			- Facility Maintenance（厂房，土建，空调洁净，给排水）
+			- 消防安防设施（消防系统，门禁等；和EHS,Security对接）
+			- 环保设施 （废水废气危废；和EHS对接；环保补贴）
+			- 厂务工程（改扩建，新线提动力配套，能源管理）
+- SG&A
+	- [[GM]]
+	- HR
+	- EHS
+	- FIN
+	- IT
+	- 行政
+		- Security
+	- BD
+	- CS
+	- RFQ
+	- SALES
+	- 法务
+- SCM
+	- PLAN
+		- PC
+		- MC
+	- 采购
+	- 物流
+	- 仓储
+- 商务中心
+	- Sales
+	- BD
+	- RFQ
+	- CS
+	- 

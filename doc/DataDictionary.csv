@@ -1,0 +1,11 @@
+场景,实体名称,业务字段名称,技术字段名字,业务定义,数据类型,是否必填,唯一性,允许值/规则,数据来源,来源字段/代码,是否需要有效期自/至，is_active,SAP代码,最终来源,责任人,前期是否先手工导入
+组织,成本中心,cost center,cost_center,财务用于收集费用，一般一个部门对应一个cost cneter,,Y,Y,"MFG,MFG-SUPT,SG&A,Charge-out",SAP-Odata,"API_COSTCENTER_SRV/A_CostCenter / A_CostCenter
+API_COSTCENTER_SRV/A_CostCenter / A_CostCenterText",Y,KS01/02/03,OA申请,部门经理,Y
+组织,,,country,,,,,,,,,,,,
+组织,,,region,,,,,,,,,,,,
+组织,,,plant,,,,,,,,,,,,
+组织,,,department,,,,,,,,,,,,
+组织,,,cost_center,,,,,,,,,,,,
+组织,,,category,,,,,,,,,,,,
+,,,vaild_to,,,,,,,,,,,,
+,,,is_active,,,,,,,,,,,,
