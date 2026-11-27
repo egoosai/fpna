@@ -2,7 +2,7 @@
 # 01 INIT
 ```shell
 python -m venv env
-source env/bin/activate
+source .venv/bin/activate
 pip install django==6.1.3
 django-admin startproject core .
 ```
