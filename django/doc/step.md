@@ -1,7 +1,7 @@
 <!-- STEP 01.01 django init -->
 # 01 INIT
 ```shell
-python -m venv env
+python -m venv .venv
 source .venv/bin/activate
 pip install django==6.1.3
 django-admin startproject core .

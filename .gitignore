@@ -28,6 +28,10 @@ venv/
 ENV/
 env/
 .python-version
+django/.venv/
+warehouse/.venv/
+ingestion/.venv/
+orchestration/.venv/
 
 # ---- Django ----
 *.log
@@ -105,9 +109,3 @@ yarn.lock.bak
 Thumbs.db
 desktop.ini
 
-# ---- Obsidian / Copilot local data ----
-/.obsidian/
-/.copilot/
-/copilot/
-/.opencode/
-/.claudian/

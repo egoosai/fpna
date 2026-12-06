@@ -9,7 +9,7 @@ https://docs.djangoproject.com/en/5.2/topics/settings/
 For the full list of settings and their values, see
 https://docs.djangoproject.com/en/5.2/ref/settings/
 """
-
+import os
 from pathlib import Path
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
@@ -80,11 +80,18 @@ WSGI_APPLICATION = 'core.wsgi.application'
 
 # Database
 # https://docs.djangoproject.com/en/5.2/ref/settings/#databases
-
+# STEP pg02.02 修改数据库配置
 DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+    "default": {
+        "ENGINE": "django.db.backends.postgresql",
+        "NAME": "fpna",
+        "USER": "fpna_django",
+        "PASSWORD": os.environ["DB_APP_PASSWORD"],
+        "HOST": "localhost",
+        "PORT": "5432",
+        # 强制数据库连接在建立后，将搜索路径设置为 core, public
+        # 这样你的代码在查表时，会优先查 core 库，再查 public 库
+        "OPTIONS": {"options": "-c search_path=core,public"},
     }
 }
 
