@@ -1,0 +1,17 @@
+# STEP looker02.01 配置seed.yml
+
+# 前置条件：先在seed中存入looker__distribution_centers.csv文件
+version: 2
+
+seeds:
+  - name: looker__distribution_centers
+    description: "This seed file contains distribution center data."
+    columns:
+      - name: id
+        description: "The unique identifier for the distribution center."
+      - name: name
+        description: "The name of the distribution center."
+      - name: latitude
+        description: "The latitude coordinate of the distribution center."
+      - name: longitude
+        description: "The longitude coordinate of the distribution center."

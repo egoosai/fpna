@@ -1,0 +1,15 @@
+# STEP looker03.01 配置source.yml
+
+# 1. 在dbt-example02.02文件夹下创建source.yml文件
+# 2. 在source.yml文件中添加以下内容
+
+version: 2
+sources:
+  - name: looker_ecommerce
+    tables:
+      - name: orders
+      - name: users
+      - name: products
+      - name: order_items
+      - name: events
+      - name: inventory_items
