@@ -34,7 +34,7 @@ models:
     # Config indicated by + and applies to all files under models/example/
     example:
       +materialized: view
-    # STEP looker01.03 定义模型下sql位置
+    # STEP looker01.03 定义staging和marts的schema和materialized类型
     staging:
       +schema: stg_looker
       +materialized: view

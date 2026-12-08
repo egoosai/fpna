@@ -1,3 +1,5 @@
+# STEP looker05.01 配置marts下的models.yml文件，以及模型
+
 version: 2
 
 models:
@@ -10,8 +12,9 @@ models:
           - unique
           - not_null
           - relationships:
-              to: ref('stg_looker__users')
-              field: id
+              arguments:
+                to: ref('stg_looker__users')
+                field: id
       - name: customer_first_name
         description: Customer first name
         data_tests:
@@ -27,7 +30,8 @@ models:
         data_tests:
           - not_null
           - accepted_values:
-              values: ['Display', 'Email', 'Facebook', 'Organic', 'Search']
+              arguments:
+                values: ['Display', 'Email', 'Facebook', 'Organic', 'Search']
       - name: total_amount_spent 
         description: Total amount customer has spent
       - name: total_items_purchased

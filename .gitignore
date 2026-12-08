@@ -109,3 +109,8 @@ yarn.lock.bak
 Thumbs.db
 desktop.ini
 
+# ---- warehouse ----
+/warehouse/fpna/target/
+/warehouse/fpna/dbt_packages/
+/warehouse/fpna/logs/
+
